@@ -3,7 +3,8 @@ name: Build and Deploy SK Screenshot Editor
 
 on:
   push:
-    branches: ["main"]
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
